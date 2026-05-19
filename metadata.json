@@ -1,0 +1,8 @@
+{
+  "name": "Biological DLA Growth",
+  "description": "An organic, 3D biological growth structure using the Diffusion Limited Aggregation (DLA) algorithm.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
